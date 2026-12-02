@@ -40,4 +40,7 @@ yarn-error.log*
 next-env.d.ts
 
 .vercel
+
+# env files
+!.env.example
 config.bat
